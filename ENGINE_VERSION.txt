@@ -1,0 +1,4 @@
+ECGB study engine bundled in study/scripts/ (no git history exists for it; it is identified by content hash).
+Engine state: as used for the ECM release v1.0 (R6-R16 builds) and unchanged for the JPV analysis.
+SHA-256  84d20b7581df014023f06a8644a05cb3b200682a3733dd5059164c0d016a46b5  study/scripts/ecgb_core.py
+SHA-256  b0e1661594fc83fb79fff4ab540899b4779a2df7a02763e2ee7410182d0d3ac6  study/scripts/ecgb_engine.py
